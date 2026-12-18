@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| RAMANANTSOA Glorisha | | ETU004665 | |
+| RAJAONAH Fenosoa Diamondra | | ETU004932 | |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/ramanantsoaglorisha-eng/cantine-s3-Glorisha-Diamondra
 
 ---
 
