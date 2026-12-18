@@ -6,6 +6,8 @@
 
 ## 1. Présentation
 
+et si j'ajoute un truc ici ?
+
 La cantine **Tsara Sakafo**, à Antananarivo, sert des repas à des groupes : une école, une association, un atelier, une famille qui prépare une cérémonie. Le groupe choisit un menu, un nombre de couverts par jour et une période de quelques jours.
 
 Un petit site existe déjà. Il n'a qu'**une seule page** : un formulaire de réservation et la liste des réservations. La page s'affiche, mais aucune règle n'est appliquée : le bouton « Réserver » envoie le formulaire vers une adresse qui n'existe pas encore.
