@@ -114,6 +114,9 @@ $dateJour = $dateJour ?? '2026-03-02';
                     </td>
                 </tr>
             <?php endforeach; ?>
+            <?php if($donnees == null) { ?>
+                <p>Null</p>
+            <?php } ?>
         </tbody>
     </table>
 </body>
