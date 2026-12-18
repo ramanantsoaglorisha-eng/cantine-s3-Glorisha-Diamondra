@@ -8,11 +8,16 @@
             filter_var($couverts, FILTER_VALIDATE_INT) === false ||
             $couverts < 1 ||
             $couverts > 50 ||
-            !in_array($menuTrim, $menus, true)){
+            !in_array($menuTrim, $menu, true)){
             $statut = 'non confirme';
         }
-       
-        return $statut;
+
+        if($statut == 'non confirme'){
+            return false;
+        }
+        if($statut == 'confirme'){
+            return true;
+        }
     }
     
     function R2($dateDebut, $dateFin): bool {
@@ -44,10 +49,16 @@
         }
         return true;
     }
-   function liste_menus(): array{
+    function liste_menus(): array{
         $pdo = Database::connexion();
         $sql = "SELECT libelle FROM menus";
         $stmt = $pdo->query($sql);
         return $stmt->fetchAll(PDO::FETCH_COLUMN);
+    }
+
+    function verif(): bool {
+        if(R3($dateDebut) && R2($dateDebut, $dateFin) && R1($nomClient, $couverts, $menu)) {
+            insert($client, $menu, $couverts, $date_debut, $date_fin, $date_jour);
+        }
     }
 ?>
