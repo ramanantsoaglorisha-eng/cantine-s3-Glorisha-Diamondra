@@ -54,7 +54,7 @@ Le fichier `NOTES.md` contient un aide-mémoire (Flight, PDO, dates) et l'espace
 - **Ordre des contrôles** : R1, puis R2, puis R3, puis R4. Le premier refus s'affiche seul.
 - **Affichage du résultat** : la vue reçoit les variables `$message` et `$type` (`'succes'` ou `'erreur'`) et les affiche en haut de page. Après une action, réaffichez la page avec `Flight::render('accueil', [...])`, comme le fait la route `GET /`.
 
-### Les données
+### Les donnée
 
 **Table `menus`**
 
